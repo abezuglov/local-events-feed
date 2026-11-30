@@ -8,23 +8,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:4997a301455c7f54@local-events-feed
-DTSTAMP:20261123T130034Z
-DTSTART;TZID=America/New_York:20261128T163000
-DTEND;TZID=America/New_York:20261128T173000
-SUMMARY:Titan New Bern Air Show (~2 hr)
-LOCATION:Union Point Park\, 210 E. Front St.\, New Bern\, NC 28560
-DESCRIPTION:Drive from Cary: ~115 mi\, ~2 hr\nDay trip: Titan Aerobatic Tea
- m's annual sunset air show over the Neuse River\, with a ~300-drone finale
- \; viewable from Union Point Park\, Council Bluff Green and the Riverwalk.
-  Some listings say Nov 27-29\; the show itself is Sat Nov 28 at 4:30 pm\, 
- so verify before driving.\nPrice: Free\nCategory: air shows\nhttps://www.v
- isitnc.com/events/titan-aerobatic-team-air-show
-URL:https://www.visitnc.com/events/titan-aerobatic-team-air-show
-END:VEVENT
-BEGIN:VEVENT
 UID:55e34138ebe01465@local-events-feed
-DTSTAMP:20261123T130034Z
+DTSTAMP:20261130T130013Z
 DTSTART;TZID=America/New_York:20261204T180000
 DTEND;TZID=America/New_York:20261204T200000
 SUMMARY:Yuletide by Lanternlight\, Historic Halifax (~1 hr 30 min)
@@ -41,7 +26,7 @@ URL:https://events.dncr.nc.gov/event/yuletide-by-lanternlight
 END:VEVENT
 BEGIN:VEVENT
 UID:18e03efb80910d74@local-events-feed
-DTSTAMP:20261123T130034Z
+DTSTAMP:20261130T130013Z
 DTSTART;TZID=America/New_York:20261205T093000
 DTEND;TZID=America/New_York:20261205T163500
 SUMMARY:Santa Express\, New Hope Valley Railway (~25 min)
@@ -54,7 +39,7 @@ URL:https://www.triangletrain.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:80b9fa0feb4a2de0@local-events-feed
-DTSTAMP:20261123T130034Z
+DTSTAMP:20261130T130013Z
 DTSTART;TZID=America/New_York:20261205T170000
 DTEND;TZID=America/New_York:20261205T203000
 SUMMARY:In Heavenly Peace: Bentonville Christmas Open House (~45 min)
@@ -70,7 +55,7 @@ URL:https://www.johnstoncountync.org/event/in-heavenly-peace:-bentonville-c
 END:VEVENT
 BEGIN:VEVENT
 UID:5b64c9aac6ba34ec@local-events-feed
-DTSTAMP:20261123T130034Z
+DTSTAMP:20261130T130013Z
 DTSTART;TZID=America/New_York:20261205T190000
 DTEND;TZID=America/New_York:20261205T210000
 SUMMARY:Fort Branch Civil War Christmas (~2 hr)
@@ -84,7 +69,7 @@ URL:https://fortbranchcivilwarsite.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:ba1074fad3f7c7f1@local-events-feed
-DTSTAMP:20261123T130034Z
+DTSTAMP:20261130T130013Z
 DTSTART;TZID=America/New_York:20261206T093000
 DTEND;TZID=America/New_York:20261206T163500
 SUMMARY:Santa Express\, New Hope Valley Railway (~25 min)
@@ -97,7 +82,7 @@ URL:https://www.triangletrain.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:112a481be44aef3d@local-events-feed
-DTSTAMP:20261123T130034Z
+DTSTAMP:20261130T130013Z
 DTSTART;TZID=America/New_York:20261209T103000
 DTEND;TZID=America/New_York:20261209T130000
 SUMMARY:Sensory-Friendly Winter Ride\, New Hope Valley Railway (~25 min)
@@ -110,7 +95,7 @@ URL:https://www.triangletrain.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:70ee6c536502cc1a@local-events-feed
-DTSTAMP:20261123T130034Z
+DTSTAMP:20261130T130013Z
 DTSTART;TZID=America/New_York:20261211T120000
 DTEND;TZID=America/New_York:20261211T190000
 SUMMARY:NCRVDA Raleigh Used RV Sale (~15 min)
@@ -125,7 +110,7 @@ URL:https://www.northcarolinarvda.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:2d85e9b28f5163c6@local-events-feed
-DTSTAMP:20261123T130034Z
+DTSTAMP:20261130T130013Z
 DTSTART;TZID=America/New_York:20261212T090000
 DTEND;TZID=America/New_York:20261212T170000
 SUMMARY:C&E Capital City Gun Show (~15 min)
@@ -139,7 +124,7 @@ URL:https://www.cegunshows.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:09ef83fe83174c98@local-events-feed
-DTSTAMP:20261123T130034Z
+DTSTAMP:20261130T130013Z
 DTSTART;TZID=America/New_York:20261212T093000
 DTEND;TZID=America/New_York:20261212T113000
 SUMMARY:Porsche Cary Cars & Coffee (~10 min)
@@ -153,7 +138,7 @@ URL:https://cary.porsche.com/en/cars-and-coffee
 END:VEVENT
 BEGIN:VEVENT
 UID:e2e54d83b62c78ec@local-events-feed
-DTSTAMP:20261123T130034Z
+DTSTAMP:20261130T130013Z
 DTSTART;TZID=America/New_York:20261212T093000
 DTEND;TZID=America/New_York:20261212T163500
 SUMMARY:Santa Express\, New Hope Valley Railway (~25 min)
@@ -166,7 +151,7 @@ URL:https://www.triangletrain.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:3ad97b723b0e6e30@local-events-feed
-DTSTAMP:20261123T130034Z
+DTSTAMP:20261130T130013Z
 DTSTART;TZID=America/New_York:20261212T100000
 DTEND;TZID=America/New_York:20261212T190000
 SUMMARY:NCRVDA Raleigh Used RV Sale (~15 min)
@@ -181,7 +166,7 @@ URL:https://www.northcarolinarvda.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:a8b9db6ea3faf693@local-events-feed
-DTSTAMP:20261123T130034Z
+DTSTAMP:20261130T130013Z
 DTSTART;TZID=America/New_York:20261212T153000
 DTEND;TZID=America/New_York:20261212T213000
 SUMMARY:Tryon Palace Candlelight Christmas Celebration (~2 hr)
@@ -197,7 +182,7 @@ URL:https://www.tryonpalace.org/events/candlelight
 END:VEVENT
 BEGIN:VEVENT
 UID:a0e08d5452abefe0@local-events-feed
-DTSTAMP:20261123T130034Z
+DTSTAMP:20261130T130013Z
 DTSTART;TZID=America/New_York:20261213T093000
 DTEND;TZID=America/New_York:20261213T163500
 SUMMARY:Santa Express\, New Hope Valley Railway (~25 min)
@@ -210,7 +195,7 @@ URL:https://www.triangletrain.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:9e3b04777afe31d7@local-events-feed
-DTSTAMP:20261123T130034Z
+DTSTAMP:20261130T130013Z
 DTSTART;TZID=America/New_York:20261213T100000
 DTEND;TZID=America/New_York:20261213T160000
 SUMMARY:NCRVDA Raleigh Used RV Sale (~15 min)
@@ -225,7 +210,7 @@ URL:https://www.northcarolinarvda.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:5640e1d4052f641f@local-events-feed
-DTSTAMP:20261123T130034Z
+DTSTAMP:20261130T130013Z
 DTSTART;TZID=America/New_York:20261213T100000
 DTEND;TZID=America/New_York:20261213T170000
 SUMMARY:C&E Capital City Gun Show (~15 min)
@@ -239,7 +224,7 @@ URL:https://www.cegunshows.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:94c6b2e7f5197789@local-events-feed
-DTSTAMP:20261123T130034Z
+DTSTAMP:20261130T130013Z
 DTSTART;TZID=America/New_York:20261219T093000
 DTEND;TZID=America/New_York:20261219T163500
 SUMMARY:Santa Express\, New Hope Valley Railway (~25 min)
@@ -252,7 +237,7 @@ URL:https://www.triangletrain.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:215b21138bb2d71a@local-events-feed
-DTSTAMP:20261123T130034Z
+DTSTAMP:20261130T130013Z
 DTSTART;TZID=America/New_York:20261219T153000
 DTEND;TZID=America/New_York:20261219T213000
 SUMMARY:Tryon Palace Candlelight Christmas Celebration (~2 hr)
@@ -268,7 +253,7 @@ URL:https://www.tryonpalace.org/events/candlelight
 END:VEVENT
 BEGIN:VEVENT
 UID:03924a0eb25c500b@local-events-feed
-DTSTAMP:20261123T130034Z
+DTSTAMP:20261130T130013Z
 DTSTART;TZID=America/New_York:20261219T170000
 DTEND;TZID=America/New_York:20261219T190000
 SUMMARY:Christmas Candlelight Open House\, Aycock Birthplace (~1 hr 15 min)
@@ -280,5 +265,41 @@ DESCRIPTION:Drive from Cary: ~70 mi\, ~1 hr 15 min\nDay trip: candlelit tou
  ar.\nPrice: $5 + tax\, ages 13 and up\nCategory: historic reenactment\nhtt
  ps://events.dncr.nc.gov/event/christmas-candlelight-open-house-2836
 URL:https://events.dncr.nc.gov/event/christmas-candlelight-open-house-2836
+END:VEVENT
+BEGIN:VEVENT
+UID:8654a06c3deadf0b@local-events-feed
+DTSTAMP:20261130T130013Z
+DTSTART;TZID=America/New_York:20261204T173000
+DTEND;TZID=America/New_York:20261204T210000
+SUMMARY:Christmas by Candlelight at Duke Homestead (~30 min)
+LOCATION:Duke Homestead State Historic Site\, 2828 Duke Homestead Rd\, Durh
+ am\, NC 27705
+DESCRIPTION:Drive from Cary: ~25 mi\, ~30 min\nCandlelit tours of the 1870 
+ Duke farm with costumed interpreters\, period Christmas music and cookies\
+ ; tours leave every 10 minutes. 2026 dates from the DNCR holiday roundup\,
+  Discover Durham and the Eventbrite ticket page\; one listing calls it fre
+ e\, so check the price when booking.\nPrice: $8 adults (timed tickets\, 20
+  per tour\; past years sold out)\nCategory: historic reenactment\nhttps://
+ events.dncr.nc.gov/event/christmas-by-candlelight-at-duke-homestead
+URL:https://events.dncr.nc.gov/event/christmas-by-candlelight-at-duke-homes
+ tead
+END:VEVENT
+BEGIN:VEVENT
+UID:6b43ca77b5f5c940@local-events-feed
+DTSTAMP:20261130T130013Z
+DTSTART;TZID=America/New_York:20261211T173000
+DTEND;TZID=America/New_York:20261211T210000
+SUMMARY:Christmas by Candlelight at Duke Homestead (~30 min)
+LOCATION:Duke Homestead State Historic Site\, 2828 Duke Homestead Rd\, Durh
+ am\, NC 27705
+DESCRIPTION:Drive from Cary: ~25 mi\, ~30 min\nCandlelit tours of the 1870 
+ Duke farm with costumed interpreters\, period Christmas music and cookies\
+ ; tours leave every 10 minutes. 2026 dates from the DNCR holiday roundup\,
+  Discover Durham and the Eventbrite ticket page\; one listing calls it fre
+ e\, so check the price when booking.\nPrice: $8 adults (timed tickets\, 20
+  per tour\; past years sold out)\nCategory: historic reenactment\nhttps://
+ events.dncr.nc.gov/event/christmas-by-candlelight-at-duke-homestead
+URL:https://events.dncr.nc.gov/event/christmas-by-candlelight-at-duke-homes
+ tead
 END:VEVENT
 END:VCALENDAR

@@ -1,15 +1,15 @@
 [
   {
-    "title": "Titan New Bern Air Show",
-    "start": "2026-11-28T16:30",
-    "end": "2026-11-28T17:30",
-    "venue": "Union Point Park",
-    "address": "210 E. Front St., New Bern, NC 28560",
-    "url": "https://www.visitnc.com/events/titan-aerobatic-team-air-show",
-    "price": "Free",
-    "category": "air shows",
-    "drive": "~115 mi, ~2 hr",
-    "description": "Day trip: Titan Aerobatic Team's annual sunset air show over the Neuse River, with a ~300-drone finale; viewable from Union Point Park, Council Bluff Green and the Riverwalk. Some listings say Nov 27-29; the show itself is Sat Nov 28 at 4:30 pm, so verify before driving."
+    "title": "Christmas by Candlelight at Duke Homestead",
+    "venue": "Duke Homestead State Historic Site",
+    "address": "2828 Duke Homestead Rd, Durham, NC 27705",
+    "url": "https://events.dncr.nc.gov/event/christmas-by-candlelight-at-duke-homestead",
+    "price": "$8 adults (timed tickets, 20 per tour; past years sold out)",
+    "category": "historic reenactment",
+    "drive": "~25 mi, ~30 min",
+    "description": "Candlelit tours of the 1870 Duke farm with costumed interpreters, period Christmas music and cookies; tours leave every 10 minutes. 2026 dates from the DNCR holiday roundup, Discover Durham and the Eventbrite ticket page; one listing calls it free, so check the price when booking.",
+    "start": "2026-12-04T17:30",
+    "end": "2026-12-04T21:00"
   },
   {
     "title": "Yuletide by Lanternlight, Historic Halifax",
@@ -93,6 +93,18 @@
     "category": "RV",
     "description": "NC RV Dealers Association used-RV show & sale; dealers cut prices to clear inventory. Fairgrounds calendar gives Fri noon-7, Sat 10-7, Sun 10-4 but lists only Dec 11-12; NCRVDA lists Dec 11-13, so verify the Sunday before going.",
     "drive": "~9 mi, ~15 min"
+  },
+  {
+    "title": "Christmas by Candlelight at Duke Homestead",
+    "venue": "Duke Homestead State Historic Site",
+    "address": "2828 Duke Homestead Rd, Durham, NC 27705",
+    "url": "https://events.dncr.nc.gov/event/christmas-by-candlelight-at-duke-homestead",
+    "price": "$8 adults (timed tickets, 20 per tour; past years sold out)",
+    "category": "historic reenactment",
+    "drive": "~25 mi, ~30 min",
+    "description": "Candlelit tours of the 1870 Duke farm with costumed interpreters, period Christmas music and cookies; tours leave every 10 minutes. 2026 dates from the DNCR holiday roundup, Discover Durham and the Eventbrite ticket page; one listing calls it free, so check the price when booking.",
+    "start": "2026-12-11T17:30",
+    "end": "2026-12-11T21:00"
   },
   {
     "title": "C&E Capital City Gun Show",
