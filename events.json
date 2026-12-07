@@ -1,76 +1,5 @@
 [
   {
-    "title": "Christmas by Candlelight at Duke Homestead",
-    "venue": "Duke Homestead State Historic Site",
-    "address": "2828 Duke Homestead Rd, Durham, NC 27705",
-    "url": "https://events.dncr.nc.gov/event/christmas-by-candlelight-at-duke-homestead",
-    "price": "$8 adults (timed tickets, 20 per tour; past years sold out)",
-    "category": "historic reenactment",
-    "drive": "~25 mi, ~30 min",
-    "description": "Candlelit tours of the 1870 Duke farm with costumed interpreters, period Christmas music and cookies; tours leave every 10 minutes. 2026 dates from the DNCR holiday roundup, Discover Durham and the Eventbrite ticket page; one listing calls it free, so check the price when booking.",
-    "start": "2026-12-04T17:30",
-    "end": "2026-12-04T21:00"
-  },
-  {
-    "title": "Yuletide by Lanternlight, Historic Halifax",
-    "start": "2026-12-04T18:00",
-    "end": "2026-12-04T20:00",
-    "venue": "Historic Halifax State Historic Site",
-    "address": "25 St David St, Halifax, NC 27839",
-    "url": "https://events.dncr.nc.gov/event/yuletide-by-lanternlight",
-    "price": "$20 per person, tickets on Eventbrite or at the site from Nov 1",
-    "category": "historic reenactment",
-    "drive": "~90 mi, ~1 hr 30 min",
-    "description": "Day trip: an evening lantern-lit tour of Halifax's colonial and early-American buildings, decorated for the season with costumed interpreters. Date and time are from the NC Historic Sites calendar; one listing gives the address as 101 N King St, so check before you go."
-  },
-  {
-    "venue": "New Hope Valley Railway",
-    "address": "3900 Bonsal Rd, New Hill, NC 27562",
-    "url": "https://www.triangletrain.com/",
-    "category": "railroads",
-    "drive": "~18 mi, ~25 min",
-    "title": "Santa Express, New Hope Valley Railway",
-    "start": "2026-12-05T09:30",
-    "end": "2026-12-05T16:35",
-    "price": "See Etix via triangletrain.com",
-    "description": "Heritage train ride with Santa aboard; departures 9:30, 11:00, 12:30, 2:15, 3:45 (about 50 min each). Heated cabooses sell out early."
-  },
-  {
-    "title": "In Heavenly Peace: Bentonville Christmas Open House",
-    "start": "2026-12-05T17:00",
-    "end": "2026-12-05T20:30",
-    "venue": "Bentonville Battlefield State Historic Site",
-    "address": "5466 Harper House Rd, Four Oaks, NC 27524",
-    "url": "https://www.johnstoncountync.org/event/in-heavenly-peace:-bentonville-christmas-open-house/18/",
-    "price": "$5, 8 & under free",
-    "category": "historic reenactment",
-    "description": "Day trip: Evening open house: candlelit Harper House, a soldiers' camp, period music, wagon rides. Canceled if it rains; call (910) 594-0789.",
-    "drive": "~40 mi, ~45 min"
-  },
-  {
-    "venue": "Fort Branch Civil War Site",
-    "address": "2883 Fort Branch Rd, Oak City, NC 27857",
-    "url": "https://fortbranchcivilwarsite.com/",
-    "category": "historic reenactment",
-    "drive": "~110 mi, ~2 hr",
-    "price": "Not listed; check the site",
-    "title": "Fort Branch Civil War Christmas",
-    "start": "2026-12-05T19:00",
-    "description": "Day trip: candlelight tour of recreated Civil War-era Christmas scenes at the fort. Late evening start, about 2 hours home."
-  },
-  {
-    "venue": "New Hope Valley Railway",
-    "address": "3900 Bonsal Rd, New Hill, NC 27562",
-    "url": "https://www.triangletrain.com/",
-    "category": "railroads",
-    "drive": "~18 mi, ~25 min",
-    "title": "Santa Express, New Hope Valley Railway",
-    "start": "2026-12-06T09:30",
-    "end": "2026-12-06T16:35",
-    "price": "See Etix via triangletrain.com",
-    "description": "Heritage train ride with Santa aboard; departures 9:30, 11:00, 12:30, 2:15, 3:45 (about 50 min each). Heated cabooses sell out early."
-  },
-  {
     "title": "Sensory-Friendly Winter Ride, New Hope Valley Railway",
     "start": "2026-12-09T10:30",
     "end": "2026-12-09T13:00",
@@ -201,6 +130,18 @@
     "category": "firearms",
     "description": "Quarterly C&E gun show; the fairgrounds calendar lists it at the Agri-Supply Exposition Center with matching hours and price. Confirm at cegunshows.com.",
     "drive": "~9 mi, ~15 min"
+  },
+  {
+    "title": "\"O Blessed Season\" Candlelight Tours, House in the Horseshoe",
+    "start": "2026-12-13T15:00",
+    "end": "2026-12-13T18:30",
+    "venue": "House in the Horseshoe State Historic Site",
+    "address": "288 Alston House Rd, Sanford, NC 27330",
+    "url": "https://historicsites.nc.gov/resources/a250-historic-sites/holiday-events",
+    "price": "Ticketed; price not yet posted",
+    "category": "historic reenactment",
+    "drive": "~45 mi, ~55 min",
+    "description": "Day trip: costumed interpreters stage an 18th-century holiday party in the candlelit 1770s Alston House, with cider by the campfire. Dec 13, 3-6:30pm comes from the state's America 250 holiday listing, which doesn't print the year; confirm and buy tickets with the site (910-947-2051)."
   },
   {
     "venue": "New Hope Valley Railway",
