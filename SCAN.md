@@ -33,4 +33,7 @@ You are the weekly local-events scanner. Do this, then stop:
 - Air shows: Wings Over Wayne at Seymour Johnson AFB (Goldsboro, ~60 mi; not every year); Raleigh Executive Jetport (Sanford) and other regional airport fly-ins; NC Aviation Museum (Asheboro) events.
 - Balloon festivals: no known leads in range (Carolina BalloonFest in Statesville is ~140 mi, too far); search for festivals and balloon glows within 120 mi.
 - Railroads: NC Transportation Museum (Spencer; Streamliners, Polar Express, Day Out with Thomas); New Hope Valley Railway (Bonsal/New Hill, ~15 mi; seasonal and Santa trains); Sandhills-area (Aberdeen, ~70 mi) rail events.
+- Natural sciences: NC Museum of Natural Sciences (11 W Jones St, Raleigh, ~13 mi; naturalsciences.org) festivals, lectures and special programs. Skip routine daily exhibits and paid camps.
+- Executive Mansion: NC Executive Mansion (200 N Blount St, Raleigh) public open houses, especially the December holiday open houses (tickets via ncdcr.gov / NC Historic Sites; often posted in November). The Governor's Western Residence in Asheville is too far.
+- Cary history: Page-Walker Arts & History Center (119 Ambassador Loop) and Cary Heritage Museum programs, Town of Cary history walks and historic-district events (townofcary.org).
 - Camping: NC State Parks events at Umstead and Jordan Lake (Umstead camping closes Oct 31).

@@ -24,7 +24,10 @@
     "RV: RV shows, rallies, RV club gatherings and expos",
     "rock climbing: climbing gym events, comps, clinics, outdoor crag meetups and cleanups",
     "modeling: scale model shows and contests (IPMS), model railroad shows, RC model events",
-    "firearms: gun shows, shooting competitions and matches, range days, safety and carry courses"
+    "firearms: gun shows, shooting competitions and matches, range days, safety and carry courses",
+    "natural history: NC Museum of Natural Sciences (Raleigh) public events, lectures, festivals and special programs",
+    "Executive Mansion: NC Governor's Executive Mansion (Raleigh) public open houses and tours",
+    "Cary history: events at Cary's historic sites (Page-Walker Arts & History Center, Cary Heritage Museum, Ivey-Ellington House, downtown Cary historic district) and Town of Cary history programs"
   ],
   "avoid": [
     "online-only events",

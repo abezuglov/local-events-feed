@@ -12,6 +12,18 @@
     "description": "Heritage train ride with Santa aboard; departures 9:30, 11:00, 12:30, 2:15, 3:45 (about 50 min each). Heated cabooses sell out early."
   },
   {
+    "address": "11 W Jones St, Raleigh, NC 27601",
+    "category": "natural history",
+    "drive": "~14 mi, ~22 min",
+    "title": "Museum Untold Tour (NC Museum of Natural Sciences)",
+    "start": "2026-12-19T14:00",
+    "end": "2026-12-19T16:00",
+    "venue": "NC Museum of Natural Sciences",
+    "url": "https://naturalsciences.org/calendar/event/museum-untold-tour-3",
+    "price": "$25 ($20 members); ticketed, limited to 10",
+    "description": "Adults-only behind-the-scenes walking tour of the museum. Listed on the museum calendar for Dec 19, 2-4pm; price and group size come from earlier listings, so confirm when booking."
+  },
+  {
     "title": "Tryon Palace Candlelight Christmas Celebration",
     "venue": "Tryon Palace",
     "address": "529 S Front St, New Bern, NC 28562",
@@ -94,5 +106,17 @@
     "description": "Gun & knife show; dates and hours (Sat 9-5, Sun 10-5) on the NC State Fair calendar and AMGOA's listing. One dealer list says Jan 18-19, so confirm with the promoter (919-781-1287).",
     "start": "2027-01-17T10:00",
     "end": "2027-01-17T17:00"
+  },
+  {
+    "address": "11 W Jones St, Raleigh, NC 27601",
+    "category": "natural history",
+    "drive": "~14 mi, ~22 min",
+    "title": "Science Caf\u00e9 (NC Museum of Natural Sciences)",
+    "start": "2027-01-21T19:00",
+    "end": "2027-01-21T20:00",
+    "venue": "NC Museum of Natural Sciences, Nature Research Center, 1st Floor",
+    "url": "https://www.naturalsciences.org/calendar/event/science-cafe-1",
+    "price": "Free",
+    "description": "Monthly informal science talk with a guest expert; also livestreamed on YouTube. Speaker not yet announced."
   }
 ]
