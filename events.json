@@ -48,6 +48,30 @@
     "description": "New Year's Day state park program, listed on the NC parks calendar for 8am-5pm at the Crabtree Creek visitor center; recent years were a self-guided scavenger hike picked up at the visitor center, so check the event page for the format."
   },
   {
+    "title": "Old North State Antique Gun & Military Collector Show",
+    "venue": "NC State Fairgrounds, Kerr Scott Building",
+    "address": "4285 Trinity Rd, Raleigh, NC 27607",
+    "url": "https://www.ncagr.gov/divisions/ncstatefair/events",
+    "price": "Adults $8 per fairgrounds calendar ($10 per other listings); ages 7-12 $1",
+    "category": "firearms",
+    "drive": "~9 mi, ~15 min",
+    "description": "Antique and military arms and memorabilia (Civil War, Indian Wars, WWI, WWII): exhibit, buy, sell, trade. Hours match on the fairgrounds calendar, civilwarevents.com and AMGOA; admission differs ($8 vs $10). Promoter: Carolina Trader Promotions, 704-254-6181.",
+    "start": "2027-01-02T09:00",
+    "end": "2027-01-02T17:00"
+  },
+  {
+    "title": "Old North State Antique Gun & Military Collector Show",
+    "venue": "NC State Fairgrounds, Kerr Scott Building",
+    "address": "4285 Trinity Rd, Raleigh, NC 27607",
+    "url": "https://www.ncagr.gov/divisions/ncstatefair/events",
+    "price": "Adults $8 per fairgrounds calendar ($10 per other listings); ages 7-12 $1",
+    "category": "firearms",
+    "drive": "~9 mi, ~15 min",
+    "description": "Antique and military arms and memorabilia (Civil War, Indian Wars, WWI, WWII): exhibit, buy, sell, trade. Hours match on the fairgrounds calendar, civilwarevents.com and AMGOA; admission differs ($8 vs $10). Promoter: Carolina Trader Promotions, 704-254-6181.",
+    "start": "2027-01-03T10:00",
+    "end": "2027-01-03T16:00"
+  },
+  {
     "title": "Dixie Gun & Knife Show, Raleigh",
     "venue": "NC State Fairgrounds, Jim Graham Building",
     "address": "4285 Trinity Rd, Raleigh, NC 27607",

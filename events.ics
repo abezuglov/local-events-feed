@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:94c6b2e7f5197789@local-events-feed
-DTSTAMP:20261217T192953Z
+DTSTAMP:20261217T193252Z
 DTSTART;TZID=America/New_York:20261219T093000
 DTEND;TZID=America/New_York:20261219T163500
 SUMMARY:Santa Express\, New Hope Valley Railway (~25 min)
@@ -22,7 +22,7 @@ URL:https://www.triangletrain.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:215b21138bb2d71a@local-events-feed
-DTSTAMP:20261217T192953Z
+DTSTAMP:20261217T193252Z
 DTSTART;TZID=America/New_York:20261219T153000
 DTEND;TZID=America/New_York:20261219T213000
 SUMMARY:Tryon Palace Candlelight Christmas Celebration (~2 hr)
@@ -38,7 +38,7 @@ URL:https://www.tryonpalace.org/events/candlelight
 END:VEVENT
 BEGIN:VEVENT
 UID:03924a0eb25c500b@local-events-feed
-DTSTAMP:20261217T192953Z
+DTSTAMP:20261217T193252Z
 DTSTART;TZID=America/New_York:20261219T170000
 DTEND;TZID=America/New_York:20261219T190000
 SUMMARY:Christmas Candlelight Open House\, Aycock Birthplace (~1 hr 15 min)
@@ -52,8 +52,23 @@ DESCRIPTION:Drive from Cary: ~70 mi\, ~1 hr 15 min\nDay trip: candlelit tou
 URL:https://events.dncr.nc.gov/event/christmas-candlelight-open-house-2836
 END:VEVENT
 BEGIN:VEVENT
+UID:2e042ab6457109a3@local-events-feed
+DTSTAMP:20261217T193252Z
+DTSTART;TZID=America/New_York:20270101T080000
+DTEND;TZID=America/New_York:20270101T170000
+SUMMARY:First Day Hike\, Umstead State Park (~20 min)
+LOCATION:William B. Umstead State Park\, Crabtree Creek Entrance & Visitor 
+ Center\, 8801 Glenwood Ave\, Raleigh\, NC 27617
+DESCRIPTION:Drive from Cary: ~12 mi\, ~20 min\nNew Year's Day state park pr
+ ogram\, listed on the NC parks calendar for 8am-5pm at the Crabtree Creek 
+ visitor center\; recent years were a self-guided scavenger hike picked up 
+ at the visitor center\, so check the event page for the format.\nPrice: Fr
+ ee\nCategory: camping\nhttps://events.dncr.nc.gov/
+URL:https://events.dncr.nc.gov/
+END:VEVENT
+BEGIN:VEVENT
 UID:c10c97ab29027fcc@local-events-feed
-DTSTAMP:20261217T192953Z
+DTSTAMP:20261217T193252Z
 DTSTART;TZID=America/New_York:20270116T090000
 DTEND;TZID=America/New_York:20270116T170000
 SUMMARY:Dixie Gun & Knife Show\, Raleigh (~15 min)
@@ -68,7 +83,7 @@ URL:https://www.ncagr.gov/divisions/ncstatefair/events
 END:VEVENT
 BEGIN:VEVENT
 UID:0cbfe8cb257d9ec4@local-events-feed
-DTSTAMP:20261217T192953Z
+DTSTAMP:20261217T193252Z
 DTSTART;TZID=America/New_York:20270117T100000
 DTEND;TZID=America/New_York:20270117T170000
 SUMMARY:Dixie Gun & Knife Show\, Raleigh (~15 min)
@@ -82,18 +97,37 @@ DESCRIPTION:Drive from Cary: ~9 mi\, ~15 min\nGun & knife show\; dates and
 URL:https://www.ncagr.gov/divisions/ncstatefair/events
 END:VEVENT
 BEGIN:VEVENT
-UID:2e042ab6457109a3@local-events-feed
-DTSTAMP:20261217T192953Z
-DTSTART;TZID=America/New_York:20270101T080000
-DTEND;TZID=America/New_York:20270101T170000
-SUMMARY:First Day Hike\, Umstead State Park (~20 min)
-LOCATION:William B. Umstead State Park\, Crabtree Creek Entrance & Visitor 
- Center\, 8801 Glenwood Ave\, Raleigh\, NC 27617
-DESCRIPTION:Drive from Cary: ~12 mi\, ~20 min\nNew Year's Day state park pr
- ogram\, listed on the NC parks calendar for 8am-5pm at the Crabtree Creek 
- visitor center\; recent years were a self-guided scavenger hike picked up 
- at the visitor center\, so check the event page for the format.\nPrice: Fr
- ee\nCategory: camping\nhttps://events.dncr.nc.gov/
-URL:https://events.dncr.nc.gov/
+UID:69dcc56dba15d625@local-events-feed
+DTSTAMP:20261217T193252Z
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T170000
+SUMMARY:Old North State Antique Gun & Military Collector Show (~15 min)
+LOCATION:NC State Fairgrounds\, Kerr Scott Building\, 4285 Trinity Rd\, Ral
+ eigh\, NC 27607
+DESCRIPTION:Drive from Cary: ~9 mi\, ~15 min\nAntique and military arms and
+  memorabilia (Civil War\, Indian Wars\, WWI\, WWII): exhibit\, buy\, sell\
+ , trade. Hours match on the fairgrounds calendar\, civilwarevents.com and 
+ AMGOA\; admission differs ($8 vs $10). Promoter: Carolina Trader Promotion
+ s\, 704-254-6181.\nPrice: Adults $8 per fairgrounds calendar ($10 per othe
+ r listings)\; ages 7-12 $1\nCategory: firearms\nhttps://www.ncagr.gov/divi
+ sions/ncstatefair/events
+URL:https://www.ncagr.gov/divisions/ncstatefair/events
+END:VEVENT
+BEGIN:VEVENT
+UID:d1c4b17be29c6a33@local-events-feed
+DTSTAMP:20261217T193252Z
+DTSTART;TZID=America/New_York:20270103T100000
+DTEND;TZID=America/New_York:20270103T160000
+SUMMARY:Old North State Antique Gun & Military Collector Show (~15 min)
+LOCATION:NC State Fairgrounds\, Kerr Scott Building\, 4285 Trinity Rd\, Ral
+ eigh\, NC 27607
+DESCRIPTION:Drive from Cary: ~9 mi\, ~15 min\nAntique and military arms and
+  memorabilia (Civil War\, Indian Wars\, WWI\, WWII): exhibit\, buy\, sell\
+ , trade. Hours match on the fairgrounds calendar\, civilwarevents.com and 
+ AMGOA\; admission differs ($8 vs $10). Promoter: Carolina Trader Promotion
+ s\, 704-254-6181.\nPrice: Adults $8 per fairgrounds calendar ($10 per othe
+ r listings)\; ages 7-12 $1\nCategory: firearms\nhttps://www.ncagr.gov/divi
+ sions/ncstatefair/events
+URL:https://www.ncagr.gov/divisions/ncstatefair/events
 END:VEVENT
 END:VCALENDAR
