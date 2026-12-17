@@ -84,6 +84,18 @@
     "end": "2027-01-03T16:00"
   },
   {
+    "venue": "North Carolina Museum of Art",
+    "address": "2110 Blue Ridge Rd, Raleigh, NC 27607",
+    "category": "art museum",
+    "drive": "~10 mi, ~17 min",
+    "title": "Notes on View: Katie Glumac (NCMA)",
+    "start": "2027-01-09T14:00",
+    "end": "2027-01-09T15:00",
+    "url": "https://ncartmuseum.org/event/notes-on-view-katie-glumac-2/",
+    "price": "Free",
+    "description": "Violinist Katie Glumac performs in the galleries. Start time from the NCMA event page; end time not listed (1 hour assumed)."
+  },
+  {
     "title": "Dixie Gun & Knife Show, Raleigh",
     "venue": "NC State Fairgrounds, Jim Graham Building",
     "address": "4285 Trinity Rd, Raleigh, NC 27607",
@@ -118,5 +130,17 @@
     "url": "https://www.naturalsciences.org/calendar/event/science-cafe-1",
     "price": "Free",
     "description": "Monthly informal science talk with a guest expert; also livestreamed on YouTube. Speaker not yet announced."
+  },
+  {
+    "venue": "North Carolina Museum of Art",
+    "address": "2110 Blue Ridge Rd, Raleigh, NC 27607",
+    "category": "art museum",
+    "drive": "~10 mi, ~17 min",
+    "title": "Sights & Sounds on Sundays: Mark and Maggie O'Connor (NCMA)",
+    "start": "2027-01-24T14:00",
+    "end": "2027-01-24T15:30",
+    "url": "https://ncartmuseum.org/event/mark-and-maggie-oconnor/",
+    "price": "$31 general admission",
+    "description": "Concert in NCMA's Sights & Sounds on Sundays series. Start time and price from the NCMA event page; end time not listed (90 min assumed)."
   }
 ]
