@@ -34,5 +34,41 @@
     "category": "historic reenactment",
     "drive": "~70 mi, ~1 hr 15 min",
     "description": "Day trip: candlelit tours of the 1800s farmstead with costumed interpreters and a hearth-cooked Christmas meal. Date, time and price are from the NC Historic Sites calendar."
+  },
+  {
+    "title": "First Day Hike, Umstead State Park",
+    "start": "2027-01-01T08:00",
+    "end": "2027-01-01T17:00",
+    "venue": "William B. Umstead State Park, Crabtree Creek Entrance & Visitor Center",
+    "address": "8801 Glenwood Ave, Raleigh, NC 27617",
+    "url": "https://events.dncr.nc.gov/",
+    "price": "Free",
+    "category": "camping",
+    "drive": "~12 mi, ~20 min",
+    "description": "New Year's Day state park program, listed on the NC parks calendar for 8am-5pm at the Crabtree Creek visitor center; recent years were a self-guided scavenger hike picked up at the visitor center, so check the event page for the format."
+  },
+  {
+    "title": "Dixie Gun & Knife Show, Raleigh",
+    "venue": "NC State Fairgrounds, Jim Graham Building",
+    "address": "4285 Trinity Rd, Raleigh, NC 27607",
+    "url": "https://www.ncagr.gov/divisions/ncstatefair/events",
+    "price": "$10, cash only (confirm with promoter)",
+    "category": "firearms",
+    "drive": "~9 mi, ~15 min",
+    "description": "Gun & knife show; dates and hours (Sat 9-5, Sun 10-5) on the NC State Fair calendar and AMGOA's listing. One dealer list says Jan 18-19, so confirm with the promoter (919-781-1287).",
+    "start": "2027-01-16T09:00",
+    "end": "2027-01-16T17:00"
+  },
+  {
+    "title": "Dixie Gun & Knife Show, Raleigh",
+    "venue": "NC State Fairgrounds, Jim Graham Building",
+    "address": "4285 Trinity Rd, Raleigh, NC 27607",
+    "url": "https://www.ncagr.gov/divisions/ncstatefair/events",
+    "price": "$10, cash only (confirm with promoter)",
+    "category": "firearms",
+    "drive": "~9 mi, ~15 min",
+    "description": "Gun & knife show; dates and hours (Sat 9-5, Sun 10-5) on the NC State Fair calendar and AMGOA's listing. One dealer list says Jan 18-19, so confirm with the promoter (919-781-1287).",
+    "start": "2027-01-17T10:00",
+    "end": "2027-01-17T17:00"
   }
 ]
