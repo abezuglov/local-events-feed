@@ -1,53 +1,5 @@
 [
   {
-    "venue": "New Hope Valley Railway",
-    "address": "3900 Bonsal Rd, New Hill, NC 27562",
-    "url": "https://www.triangletrain.com/",
-    "category": "railroads",
-    "drive": "~18 mi, ~25 min",
-    "title": "Santa Express, New Hope Valley Railway",
-    "start": "2026-12-19T09:30",
-    "end": "2026-12-19T16:35",
-    "price": "See Etix via triangletrain.com",
-    "description": "Heritage train ride with Santa aboard; departures 9:30, 11:00, 12:30, 2:15, 3:45 (about 50 min each). Heated cabooses sell out early."
-  },
-  {
-    "address": "11 W Jones St, Raleigh, NC 27601",
-    "category": "natural history",
-    "drive": "~14 mi, ~22 min",
-    "title": "Museum Untold Tour (NC Museum of Natural Sciences)",
-    "start": "2026-12-19T14:00",
-    "end": "2026-12-19T16:00",
-    "venue": "NC Museum of Natural Sciences",
-    "url": "https://naturalsciences.org/calendar/event/museum-untold-tour-3",
-    "price": "$25 ($20 members); ticketed, limited to 10",
-    "description": "Adults-only behind-the-scenes walking tour of the museum. Listed on the museum calendar for Dec 19, 2-4pm; price and group size come from earlier listings, so confirm when booking."
-  },
-  {
-    "title": "Tryon Palace Candlelight Christmas Celebration",
-    "venue": "Tryon Palace",
-    "address": "529 S Front St, New Bern, NC 28562",
-    "url": "https://www.tryonpalace.org/events/candlelight",
-    "price": "Ticketed; regular price not yet confirmed (early-bird ended Oct 1). Non-refundable, often sells out",
-    "category": "historic reenactment",
-    "drive": "~115 mi, ~2 hr",
-    "description": "Day trip: candlelit tours of the decorated 18th-century Palace and the Stanly and Dixon Houses, with a fife and drum corps, costumed interpreters and a black-powder fireworks show around 9:30pm. Dates and hours are from the Palace's own event page; buy tickets early.",
-    "start": "2026-12-19T15:30",
-    "end": "2026-12-19T21:30"
-  },
-  {
-    "title": "Christmas Candlelight Open House, Aycock Birthplace",
-    "start": "2026-12-19T17:00",
-    "end": "2026-12-19T19:00",
-    "venue": "Governor Charles B. Aycock Birthplace State Historic Site",
-    "address": "264 Governor Aycock Rd, Fremont, NC 27830",
-    "url": "https://events.dncr.nc.gov/event/christmas-candlelight-open-house-2836",
-    "price": "$5 + tax, ages 13 and up",
-    "category": "historic reenactment",
-    "drive": "~70 mi, ~1 hr 15 min",
-    "description": "Day trip: candlelit tours of the 1800s farmstead with costumed interpreters and a hearth-cooked Christmas meal. Date, time and price are from the NC Historic Sites calendar."
-  },
-  {
     "title": "First Day Hike, Umstead State Park",
     "start": "2027-01-01T08:00",
     "end": "2027-01-01T17:00",
