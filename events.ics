@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2e042ab6457109a3@local-events-feed
-DTSTAMP:20261221T130012Z
+DTSTAMP:20261228T125957Z
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T170000
 SUMMARY:First Day Hike\, Umstead State Park (~20 min)
@@ -24,7 +24,7 @@ URL:https://events.dncr.nc.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:69dcc56dba15d625@local-events-feed
-DTSTAMP:20261221T130012Z
+DTSTAMP:20261228T125957Z
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T170000
 SUMMARY:Old North State Antique Gun & Military Collector Show (~15 min)
@@ -41,7 +41,7 @@ URL:https://www.ncagr.gov/divisions/ncstatefair/events
 END:VEVENT
 BEGIN:VEVENT
 UID:d1c4b17be29c6a33@local-events-feed
-DTSTAMP:20261221T130012Z
+DTSTAMP:20261228T125957Z
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T160000
 SUMMARY:Old North State Antique Gun & Military Collector Show (~15 min)
@@ -58,7 +58,7 @@ URL:https://www.ncagr.gov/divisions/ncstatefair/events
 END:VEVENT
 BEGIN:VEVENT
 UID:3d59e1e4671da712@local-events-feed
-DTSTAMP:20261221T130012Z
+DTSTAMP:20261228T125957Z
 DTSTART;TZID=America/New_York:20270109T140000
 DTEND;TZID=America/New_York:20270109T150000
 SUMMARY:Notes on View: Katie Glumac (NCMA) (~17 min)
@@ -72,7 +72,7 @@ URL:https://ncartmuseum.org/event/notes-on-view-katie-glumac-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:c10c97ab29027fcc@local-events-feed
-DTSTAMP:20261221T130012Z
+DTSTAMP:20261228T125957Z
 DTSTART;TZID=America/New_York:20270116T090000
 DTEND;TZID=America/New_York:20270116T170000
 SUMMARY:Dixie Gun & Knife Show\, Raleigh (~15 min)
@@ -87,7 +87,7 @@ URL:https://www.ncagr.gov/divisions/ncstatefair/events
 END:VEVENT
 BEGIN:VEVENT
 UID:0cbfe8cb257d9ec4@local-events-feed
-DTSTAMP:20261221T130012Z
+DTSTAMP:20261228T125957Z
 DTSTART;TZID=America/New_York:20270117T100000
 DTEND;TZID=America/New_York:20270117T170000
 SUMMARY:Dixie Gun & Knife Show\, Raleigh (~15 min)
@@ -102,7 +102,7 @@ URL:https://www.ncagr.gov/divisions/ncstatefair/events
 END:VEVENT
 BEGIN:VEVENT
 UID:2139d5a5909e04ef@local-events-feed
-DTSTAMP:20261221T130012Z
+DTSTAMP:20261228T125957Z
 DTSTART;TZID=America/New_York:20270121T190000
 DTEND;TZID=America/New_York:20270121T200000
 SUMMARY:Science Café (NC Museum of Natural Sciences) (~22 min)
@@ -116,7 +116,7 @@ URL:https://www.naturalsciences.org/calendar/event/science-cafe-1
 END:VEVENT
 BEGIN:VEVENT
 UID:aed8d9e0337b864d@local-events-feed
-DTSTAMP:20261221T130012Z
+DTSTAMP:20261228T125957Z
 DTSTART;TZID=America/New_York:20270124T140000
 DTEND;TZID=America/New_York:20270124T153000
 SUMMARY:Sights & Sounds on Sundays: Mark and Maggie O'Connor (NCMA) (~17 mi
@@ -128,5 +128,36 @@ DESCRIPTION:Drive from Cary: ~10 mi\, ~17 min\nConcert in NCMA's Sights & S
  nd time not listed (90 min assumed).\nPrice: $31 general admission\nCatego
  ry: art museum\nhttps://ncartmuseum.org/event/mark-and-maggie-oconnor/
 URL:https://ncartmuseum.org/event/mark-and-maggie-oconnor/
+END:VEVENT
+BEGIN:VEVENT
+UID:e59e2d3275ea085a@local-events-feed
+DTSTAMP:20261228T125957Z
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T103000
+SUMMARY:First Day Hike\, Jordan Lake (~25 min)
+LOCATION:Jordan Lake State Recreation Area\, Ebenezer Church Day Use Area\,
+  2582 Beaver Creek Rd\, Apex\, NC 27502
+DESCRIPTION:Drive from Cary: ~15 mi\, ~25 min\nRanger-led New Year's Day hi
+ ke of about 1 mile\, moderate\, all ages. Listing gives the Ebenezer Churc
+ h address but no exact meeting spot\; verify on ncparks.gov before going. 
+ Overlaps the Umstead hike (8am) on the same morning.\nPrice: Free (park en
+ trance fees may apply)\nCategory: camping\nhttps://events.dncr.nc.gov/even
+ t/2027-first-day-hike-9665
+URL:https://events.dncr.nc.gov/event/2027-first-day-hike-9665
+END:VEVENT
+BEGIN:VEVENT
+UID:b1598841ae54b9fd@local-events-feed
+DTSTAMP:20261228T125957Z
+DTSTART;TZID=America/New_York:20270117T140000
+DTEND;TZID=America/New_York:20270117T153000
+SUMMARY:Sights & Sounds on Sundays: Hermitage Piano Trio (NCMA) (~17 min)
+LOCATION:North Carolina Museum of Art\, 2110 Blue Ridge Rd\, Raleigh\, NC 2
+ 7607
+DESCRIPTION:Drive from Cary: ~10 mi\, ~17 min\nChamber Music Raleigh concer
+ t by the Grammy-nominated Hermitage Piano Trio (Keylin\, Antonov\, Kazants
+ ev). End time assumed\; the museum lists only the 2pm start.\nPrice: $31 (
+ $28 members\, $23 students)\nCategory: art museum\nhttps://ncartmuseum.org
+ /event/hermitage-piano-trio/
+URL:https://ncartmuseum.org/event/hermitage-piano-trio/
 END:VEVENT
 END:VCALENDAR

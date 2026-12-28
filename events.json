@@ -12,6 +12,18 @@
     "description": "New Year's Day state park program, listed on the NC parks calendar for 8am-5pm at the Crabtree Creek visitor center; recent years were a self-guided scavenger hike picked up at the visitor center, so check the event page for the format."
   },
   {
+    "title": "First Day Hike, Jordan Lake",
+    "start": "2027-01-01T09:00",
+    "end": "2027-01-01T10:30",
+    "venue": "Jordan Lake State Recreation Area, Ebenezer Church Day Use Area",
+    "address": "2582 Beaver Creek Rd, Apex, NC 27502",
+    "url": "https://events.dncr.nc.gov/event/2027-first-day-hike-9665",
+    "price": "Free (park entrance fees may apply)",
+    "category": "camping",
+    "drive": "~15 mi, ~25 min",
+    "description": "Ranger-led New Year's Day hike of about 1 mile, moderate, all ages. Listing gives the Ebenezer Church address but no exact meeting spot; verify on ncparks.gov before going. Overlaps the Umstead hike (8am) on the same morning."
+  },
+  {
     "title": "Old North State Antique Gun & Military Collector Show",
     "venue": "NC State Fairgrounds, Kerr Scott Building",
     "address": "4285 Trinity Rd, Raleigh, NC 27607",
@@ -70,6 +82,18 @@
     "description": "Gun & knife show; dates and hours (Sat 9-5, Sun 10-5) on the NC State Fair calendar and AMGOA's listing. One dealer list says Jan 18-19, so confirm with the promoter (919-781-1287).",
     "start": "2027-01-17T10:00",
     "end": "2027-01-17T17:00"
+  },
+  {
+    "title": "Sights & Sounds on Sundays: Hermitage Piano Trio (NCMA)",
+    "start": "2027-01-17T14:00",
+    "end": "2027-01-17T15:30",
+    "venue": "North Carolina Museum of Art",
+    "address": "2110 Blue Ridge Rd, Raleigh, NC 27607",
+    "url": "https://ncartmuseum.org/event/hermitage-piano-trio/",
+    "price": "$31 ($28 members, $23 students)",
+    "category": "art museum",
+    "drive": "~10 mi, ~17 min",
+    "description": "Chamber Music Raleigh concert by the Grammy-nominated Hermitage Piano Trio (Keylin, Antonov, Kazantsev). End time assumed; the museum lists only the 2pm start."
   },
   {
     "address": "11 W Jones St, Raleigh, NC 27601",
